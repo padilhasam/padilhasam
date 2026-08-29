@@ -43,7 +43,6 @@ O sistema tem como objetivo auxiliar na organização e gerenciamento de informa
 - Bootstrap
 - JavaScript
 - PHP
-- Laravel
 - MySQL
 
 ## 📚 Atualmente estudando
